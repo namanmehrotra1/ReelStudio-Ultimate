@@ -73,4 +73,4 @@ Media, analysis caches, export jobs, model weights, tokens and local configurati
 
 ## Contributing and licensing
 
-Issues and pull requests are welcome once the repository is published. Use synthetic or openly licensed test fixtures; do not upload personal clips, provider keys or third-party binaries. Project licensing is pending maintainer confirmation. Third-party components retain their own licenses.
+Issues and pull requests are welcome once the repository is published. Use synthetic or openly licensed test fixtures; do not upload personal clips, provider keys or third-party binaries. Project source is licensed under the [MIT License](LICENSE). This license applies only to the original project source, not to separately installed third-party components. Third-party components retain their own licenses.
